@@ -17,7 +17,7 @@ I'd like to take the opportunity to say a huge thank you to those that donate to
 
 ---
 
-¹ Donation Amount Listed Is After Transaction Fees Have Taken Place.
+¹ Donation amount listed is after transaction fees have taken place.
 
 ² Paypal can't possibly spare the expense of 4 cents to send this money to Frog so yada yada transaction fees here too
 
