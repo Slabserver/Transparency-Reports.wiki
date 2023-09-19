@@ -51,4 +51,4 @@ Nano Address⁵⁶: `nano_1ga5xm9sqmaijgsnqti9atty7111a7gbdknram46pbpaecgfzrxbk4
 
 ---
 
-If anyone has queries, wants to see verification of donations, or has feedback on how we present this, feel free to PM me or share it in the comments below.
+If anyone has queries, wants to see verification of donations, or has feedback on how we present this, please contact the staff team.
