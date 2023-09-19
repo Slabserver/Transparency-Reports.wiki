@@ -21,4 +21,4 @@ I'd like to take the opportunity to say a huge thank you to those that donate to
 
 ² Paypal can't possibly spare the expense of 4 cents to send this money to Frog so yada yada transaction fees here too
 
-³ Unless Disclosed Otherwise, This Will Always Be Put Forward Towards Next Months Server Costs, And Will Be Displayed In 'Rollover Donations' Within The Transparency Report.
+³ Unless disclosed otherwise, this will always be put forward towards next months server costs, and will be displayed in 'Rollover Donations' within the Transparency Report.
