@@ -5,15 +5,38 @@
 - [August 2023](https://github.com/Slabserver/Transparency-Reports/wiki/August-2023)
 - [July 2023](https://github.com/Slabserver/Transparency-Reports/wiki/July-2023)
 - More coming soon!
-## 2022
+
+<details>
+<summary><h2>2022</h2></summary>
+
 - Coming soon!
-## 2021
+
+</details>
+
+<details>
+<summary><h2>2021</h2></summary>
+
 - Coming soon!
-## 2020
+
+</details>
+
+<details>
+<summary><h2>2020</h2></summary>
+
 - Coming soon!
-## 2019
+
+</details>
+
+<details>
+<summary><h2>2019</h2></summary>
+
 - Coming soon!
-## 2018
+
+</details>
+
+<details>
+<summary><h2>2018</h2></summary>
+
 - Coming soon!
 - [October 2018](https://github.com/Slabserver/Transparency-Reports/wiki/October-2018)
 - [September 2018](https://github.com/Slabserver/Transparency-Reports/wiki/September-2018)
@@ -25,10 +48,17 @@
 - [March 2018](https://github.com/Slabserver/Transparency-Reports/wiki/March-2018)
 - [February 2018](https://github.com/Slabserver/Transparency-Reports/wiki/February-2018)
 - [January 2018](https://github.com/Slabserver/Transparency-Reports/wiki/January-2018)
-## 2017
+
+</details>
+
+<details>
+<summary><h2>2017</h2></summary>
+
 - [December 2017](https://github.com/Slabserver/Transparency-Reports/wiki/December-2017)
 - [November 2017](https://github.com/Slabserver/Transparency-Reports/wiki/November-2017)
 - [October 2017](https://github.com/Slabserver/Transparency-Reports/wiki/October-2017)
 - [September 2017](https://github.com/Slabserver/Transparency-Reports/wiki/September-2017)
 - [August 2017](https://github.com/Slabserver/Transparency-Reports/wiki/August-2017)
 - [July 2017](https://github.com/Slabserver/Transparency-Reports/wiki/July-2017)
+
+</details>
