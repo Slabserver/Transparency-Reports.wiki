@@ -11,7 +11,7 @@ Slabserver Cost| $27.48
 Discord Bot Server Cost| $3.49
 Combined Server Cost| $30.97
 ---|---
-**Remaining Donation Funds² **  |  **$0.00**
+**Remaining Donation Funds²**  |  **$0.00**
 
 
 ¹ Donation amount listed is after transaction fees have taken place.
