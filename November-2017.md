@@ -13,6 +13,7 @@ Combined Server Cost| $30.97
 ---|---
 **Remaining Donation Funds²**  |  **$0.00**
 
+---
 
 ¹ Donation amount listed is after transaction fees have taken place.
 
