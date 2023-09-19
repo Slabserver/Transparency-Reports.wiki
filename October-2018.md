@@ -2,16 +2,16 @@
 
 Costs/Donations |      $
 ---|---
-Monthly Paypal Donations^1| $13.76
-Monthly Patreon Donations^1| $31.84
+Monthly Paypal Donations¹| $13.76
+Monthly Patreon Donations¹| $31.84
 Total Donations (Month)| $45.60
 Existing Rollover Donations| $75.84
 ---|---
 Slabserver Cost| $27.48
-Discord Bot Server Cost| $3.35^2
+Discord Bot Server Cost| $3.35²
 Combined Server Cost| $30.83
 ---|---
-**Remaining Donation Funds** ^3   |  **$90.61**
+**Remaining Donation Funds³**   |  **$90.61**
 
 ---
 
