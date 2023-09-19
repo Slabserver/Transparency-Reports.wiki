@@ -15,6 +15,10 @@
 - Coming soon!
 ## 2018
 - Coming soon!
+- [April 2018](https://github.com/Slabserver/Transparency-Reports/wiki/April-2018)
+- [March 2017](https://github.com/Slabserver/Transparency-Reports/wiki/March-2018)
+- [February 2017](https://github.com/Slabserver/Transparency-Reports/wiki/February-2018)
+- [January 2018](https://github.com/Slabserver/Transparency-Reports/wiki/January-2018)
 ## 2017
 - [December 2017](https://github.com/Slabserver/Transparency-Reports/wiki/December-2017)
 - [November 2017](https://github.com/Slabserver/Transparency-Reports/wiki/November-2017)
