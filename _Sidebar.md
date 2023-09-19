@@ -6,4 +6,14 @@
 - [July 2023](https://github.com/Slabserver/Transparency-Reports/wiki/July-2023)
 
 ## 2022
+
+## 2021
+
+## 2020
+
+## 2019
+
+## 2018
+
+## 2017
 - Coming soon!
