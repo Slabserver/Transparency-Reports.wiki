@@ -31,6 +31,7 @@
 <summary><h2>2019</h2></summary>
 
 - Coming soon!
+- [July 2019](https://github.com/Slabserver/Transparency-Reports/wiki/July-2019)
 - [June 2019](https://github.com/Slabserver/Transparency-Reports/wiki/June-2019)
 - [May 2019](https://github.com/Slabserver/Transparency-Reports/wiki/May-2019)
 - [April 2019](https://github.com/Slabserver/Transparency-Reports/wiki/April-2019)
