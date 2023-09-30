@@ -24,13 +24,18 @@
 <summary><h2>2020</h2></summary>
 
 - Coming soon!
+- [June 2020](https://github.com/Slabserver/Transparency-Reports/wiki/June-2020)
+- [May 2020](https://github.com/Slabserver/Transparency-Reports/wiki/May-2020)
+- [April 2020](https://github.com/Slabserver/Transparency-Reports/wiki/April-2020)
+- [March 2020](https://github.com/Slabserver/Transparency-Reports/wiki/March-2020)
+- [February 2020](https://github.com/Slabserver/Transparency-Reports/wiki/February-2020)
+- [January 2020](https://github.com/Slabserver/Transparency-Reports/wiki/January-2020)
 
 </details>
 
 <details>
 <summary><h2>2019</h2></summary>
 
-- Coming soon!
 - [December 2019](https://github.com/Slabserver/Transparency-Reports/wiki/December-2019)
 - [November 2019](https://github.com/Slabserver/Transparency-Reports/wiki/November-2019)
 - [October 2019](https://github.com/Slabserver/Transparency-Reports/wiki/October-2019)
