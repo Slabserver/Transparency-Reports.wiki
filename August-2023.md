@@ -16,7 +16,7 @@ Dedicated Server Cost²| -$88.71
 ---
 
 ### State of the Slab
-**Current staff tasks being tracked as of 5th August⁴:**
+**Current staff tasks being tracked as of 5th August 2023⁴:**
 
 ![State of the Slab August 2023](https://github.com/Slabserver/Transparency-Reports/blob/master/State-Of-The-Slab/2023/August.png?raw=true "State of the Slab August 2023")
 
