@@ -16,9 +16,11 @@ Dedicated Server Cost²| -$88.71
 ---
 
 ### State of the Slab
-**[Current staff tasks being tracked as of 5th August](https://i.imgur.com/SK4NUQL.png)**.
+**Current staff tasks being tracked as of 5th August:**
 
-Here's a recap of the staff team actions throughout the last month:
+![State of the Slab August 2023](https://github.com/Slabserver/Transparency-Reports/blob/master/State-Of-The-Slab/2023/August.png?raw=true "State of the Slab August 2023")
+
+**Here's a recap of the staff team actions throughout the last month:**
 
 - We updated our Survival and Creative servers to 1.20.1.
 - We did some behind-the-scenes pruning of our storage, most notably of CoreProtect. For now, this only affects entity deaths more than 6 months old.
