@@ -49,7 +49,3 @@ Nano Address⁵⁶: `nano_1ga5xm9sqmaijgsnqti9atty7111a7gbdknram46pbpaecgfzrxbk4
 ⁵ This address will only ever be used for community purposes. Any transactions you see on a blockchain explorer reflect community donations moving to the address, or being sent to an exchange to be converted into fiat money to make donations with. Any conversion from crypto into fiat will be noted in the donation breakdown. The cryptocurrencies accepted by Slabserver are not to be considered financial or investment advice.
 
 ⁶ [Nano](https://nano.org/) is an interesting cryptocurrency I stumbled upon with some really promising green tech. While I don’t expect this address to be used, I believe that Nano allows us to receive the maximum % of your donation out of all available options, given that Paypal and Patreon seem to take an ever increasing cut.
-
----
-
-If anyone has queries, wants to see verification of donations, or has feedback on how we present this, feel free to PM me or share it in the comments below.
