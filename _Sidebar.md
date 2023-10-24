@@ -10,7 +10,8 @@
 <details>
 <summary><h2>2022</h2></summary>
 
-- Coming soon!
+- [February 2022](https://github.com/Slabserver/Transparency-Reports/wiki/February-2022)
+- [January 2022](https://github.com/Slabserver/Transparency-Reports/wiki/January-2022)
 
 </details>
 
