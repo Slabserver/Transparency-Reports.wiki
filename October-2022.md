@@ -13,6 +13,7 @@ Dedicated Server Cost²| -$87.02
 ---|---
 **Remaining Donation Funds** ³   |  **$421.49**
 
+---
 
 ### State of the Slab
 **Current staff tasks being tracked as of 1st Nov 2022⁴:**
