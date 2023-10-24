@@ -17,7 +17,6 @@
 <details>
 <summary><h2>2021</h2></summary>
 
-- Coming soon!
 - [December 2021](https://github.com/Slabserver/Transparency-Reports/wiki/December-2021)
 - [November 2021](https://github.com/Slabserver/Transparency-Reports/wiki/November-2021)
 - [October 2021](https://github.com/Slabserver/Transparency-Reports/wiki/October-2021)
