@@ -21,7 +21,7 @@ Existing Rollover Donations| $382.95
 
 ![State of the Slab December 2021](https://github.com/Slabserver/Transparency-Reports/blob/master/State-Of-The-Slab/2021/December.png?raw=true "State of the Slab December 2021")
 
-Here's a recap of the staff team actions throughout the last month:
+**Here's a recap of the staff team actions throughout the last month:**
 
 - We’ve finally completed our server move to Ionos! Every single game server and Discord bot has now been migrated, and we are no longer paying for our SoYouStart server. [docs.slabserver.org](https://github.com/Slabserver/Slabserver-Documentation/wiki/Architecture) has also been updated accordingly.
     - This move has been months in the works, and not only has this come with a performance bump and increased storage space, it finally unblocked a couple other items on our ZenHub boards, most notably:
