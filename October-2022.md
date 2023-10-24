@@ -40,8 +40,6 @@ Dedicated Server Cost²| -$87.02
 
 -	We've...got some redacted stuff on the board. I appreciate this isn't so helpful for you guys, but they're a couple of things we're just not ready to commit to publicly, and you should hear about both this year.
 
-- ^^We've ^^got ^^some ^^redacted ^^stuff ^^that's ^^not ^^even ^^on ^^the ^^board ^^yet ^^too ^^sorry ^^I ^^know ^^that's ^^extra ^^unhelpful ^^just ^^know ^^we're ^^always ^^working ^^really ^^hard ^^on ^^some ^^really ^^cool ^^stuff ^^for ^^you ^^all ^^<3
-
 ---
 
 ### Server Donation Links
