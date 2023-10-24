@@ -10,6 +10,8 @@
 <details>
 <summary><h2>2022</h2></summary>
 
+- [December 2022](https://github.com/Slabserver/Transparency-Reports/wiki/December-2022)
+- [November 2022](https://github.com/Slabserver/Transparency-Reports/wiki/November-2022)
 - [October 2022](https://github.com/Slabserver/Transparency-Reports/wiki/October-2022)
 - [September 2022](https://github.com/Slabserver/Transparency-Reports/wiki/September-2022)
 - [August 2022](https://github.com/Slabserver/Transparency-Reports/wiki/August-2022)
