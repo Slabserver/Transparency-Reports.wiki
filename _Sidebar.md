@@ -1,6 +1,11 @@
 # Transparency Reports
 
-## 2023
+## 2024
+Coming soon!
+
+<details>
+<summary><h2>2023</h2></summary>
+
 - [November 2023](https://github.com/Slabserver/Transparency-Reports/wiki/November-2023)
 - [October 2023](https://github.com/Slabserver/Transparency-Reports/wiki/October-2023)
 - [September 2023](https://github.com/Slabserver/Transparency-Reports/wiki/September-2023)
@@ -12,6 +17,8 @@
 - [March 2023](https://github.com/Slabserver/Transparency-Reports/wiki/March-2023)
 - [February 2023](https://github.com/Slabserver/Transparency-Reports/wiki/February-2023)
 - [January 2023](https://github.com/Slabserver/Transparency-Reports/wiki/January-2023)
+
+</details>
 
 <details>
 <summary><h2>2022</h2></summary>
