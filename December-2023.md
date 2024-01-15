@@ -17,7 +17,7 @@ Dedicated Server Cost²| -$85.27
 
 ### State of the Slab
 
-State of the Slab resumed in [January 2024](https://github.com/Slabserver/Transparency-Reports/wiki/January-2024), due to a staff hiatus during December 2023.
+State of the Slab resumes in [January 2024](https://github.com/Slabserver/Transparency-Reports/wiki/January-2024), due to a staff hiatus during December 2023.
 
 
 ---
