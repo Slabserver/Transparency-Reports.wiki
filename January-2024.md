@@ -25,7 +25,8 @@ Dedicated Server Cost²| -$88.28
 
 #### The small stuff:
 - We released The Great Slabserver Poll of 2024, gathering demographics, suggestions, and feedback from the community. In less than 24 hours in we'd already received more responses than last year, 
-In less than 24 hours, we've already received more responses than last year, and we can't wait to see what the final total ends up being. It'll take us a couple of weeks after the poll closes to sort through and discuss the results in depth, but we'll aim to publish any major decisions from the poll in #announcements as soon as we can!
+In less than 24 hours, we've already received more responses than last year, and we can't wait to see what the final total ends up being.
+  - It'll take us a couple of weeks after the poll closes to sort through and discuss the results in depth, but we'll aim to publish any major decisions from the poll in #announcements as soon as we can!
 - We fixed an exploit with Lite2Edit involving falling block entities - thank you to the community member that flagged this to us!
 - We fixed an issue with [Ergobot](https://discord.com/channels/146701388234227712/147017948912025601/1166833906461450280) where the snapshot server was not correctly restarting after a new Minecraft release. This was a result of the [mojang version manifest](https://piston-meta.mojang.com/mc/game/version_manifest.json) inconsistently returning etags, and we've updated the bot to handle this accordingly.
 - We updated Modbot with a small quality of life improvement to [inform muted members how long before their mute expires](https://i.imgur.com/QoI0kww.png).
