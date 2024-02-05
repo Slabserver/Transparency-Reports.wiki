@@ -2,8 +2,8 @@
 
 ## 2024
 
-- [January 2024](https://github.com/Slabserver/Transparency-Reports/wiki/January-2024)
 - [February 2024](https://github.com/Slabserver/Transparency-Reports/wiki/February-2024)
+- [January 2024](https://github.com/Slabserver/Transparency-Reports/wiki/January-2024)
 
 <details>
 <summary><h2>2023</h2></summary>
