@@ -19,7 +19,7 @@ Dedicated Server Cost²| -$86.82
 
 **Current staff tasks being tracked as of 12th March 2024⁴:**
 
-![State of the Slab February 2024](https://github.com/Slabserver/Transparency-Reports/blob/master/State-Of-The-Slab/2024/March.png?raw=true "State of the Slab March 2024")
+![State of the Slab March 2024](https://github.com/Slabserver/Transparency-Reports/blob/master/State-Of-The-Slab/2024/March.png?raw=true "State of the Slab March 2024")
 
 **Here's a recap of the staff team actions throughout the last month:**
 - We've moved [slabserver.org/shopping-district](https://slabserver.org/shopping-district) over to our Slabserver Documentation pages, hot on the heels of the [lag](https://slabserver.org/lag) change last month.
