@@ -28,8 +28,8 @@ Dedicated Server Cost²| -$86.32
 - We've enabled the Community feature within our Discord, which allows the "Browse Channels" feature to hide individual channels from the left sidebar.
 - We fixed a bug on Slabserver where advancements would occasionally be announced twice in chat.
 - We've created a forum channel for suggestions called #feedback, and archived the original #suggestions channel. This was largely in response to some of the feedback we received from the community about the structure and constructive nature of #suggestions, and we hope to see more feedback topics here in the coming months⁵.
-- We've started moving our slabserver.org registrar from Google Domains to Cloudflare, because [Google can't keep a good thing alive](https://discord.com/channels/315128753875582977/778419503394193439/1229518185611399168).
-- We [updated our architecture page](https://discord.com/channels/315128753875582977/778419503394193439/1229517827355185235) to make it clearer that our whitelists and banlists apply to, and are shared, across all servers within both of our proxies.
+- We've started moving our slabserver.org registrar from Google Domains to Cloudflare, because [Google can't keep a good thing alive](https://killedbygoogle.com/).
+- We [updated our architecture page](https://github.com/Slabserver/Slabserver-Documentation/wiki/Architecture/_compare/a2bb3dd5e125d5fe237ad72ad95c1e49459d73f1) to make it clearer that our whitelists and banlists apply to, and are shared, across all servers within both of our proxies.
 - We made a bunch of Slabserver logos that show as embeds for our various GitHub Pages - here's an [example](https://repository-images.githubusercontent.com/351605320/51d618cf-5583-45da-8683-e5f2ef62f7bb)!
   - We've used a common template for these logos, so that the format can easily be extended in the future for various other projects and announcements - see the Season Four and Vault Hunter announcement logos as examples.
   - The template Blockbench files, along with some usage guidelines, are available over at the Slabserver Documentation "[Downloads](https://github.com/Slabserver/Slabserver-Documentation/wiki/Downloads)" page.
