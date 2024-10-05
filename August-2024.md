@@ -62,4 +62,24 @@ Hetzner VPS Speedtest Cost| -$3.39
 - We received a significant number of Paypal donations this month, in response to the Survival reset and dedicated server move. Several people noted that their contributions were to help cover the additional month of Ionos cost we've incurred due to the Hetzner delays, and two individuals contributed an astronomical amount of the total donations this month. From the bottom of our hearts, thank you to everyone for your incredibly generous donations.
 
 - We hosted the Season 4 Ender Dragon fight... and have a missing Dragon Egg. After the Ender Dragon was first defeated, four candles appeared where the Dragon Egg should have been, along with a [mysterious book](https://github.com/user-attachments/assets/355ba211-0b64-46f3-bdb1-756ef015f038).
-  - In addition to the Dragon Wings, the Ender Dragon now also drops an [Initiation Candle](https://github.com/user-attachments/assets/ac714d77-f258-427e-b3bf-6079701b67e9)... 
+  - In addition to the Dragon Wings, the Ender Dragon now also drops an [Initiation Candle](https://github.com/user-attachments/assets/ac714d77-f258-427e-b3bf-6079701b67e9)...
+
+
+---
+
+### Server Donation Links
+Paypal: https://slabserver.org/paypal
+
+Patreon: https://slabserver.org/patreon
+
+---
+
+¹ Donation amount listed is after transaction fees have taken place.
+
+² The dedicated server hosts all of our game servers, databases, as well as our various Discord bots. You can find more detail on this [in our wiki](https://github.com/Slabserver/Slabserver-Documentation/wiki/Architecture)
+
+³ Unless disclosed otherwise, this will always be put forward towards next months server costs, and will be displayed in ‘rollover donations’ within the transparency report.
+
+⁴ There will be occasions that certain items on the board are redacted, should they still be in [draft](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#creating-draft-issues), or contain sensitive tasks or information.
+
+⁵ The [Priority](https://github.com/Slabserver/Transparency-Reports/blob/master/Resources/Priority.png) and [Size](https://github.com/Slabserver/Transparency-Reports/blob/master/Resources/Size.png) labels for our State of the Slab Board are a rough estimate of the amount of work involved, and quite honestly are just assigned based on vibes.
