@@ -26,7 +26,7 @@ Hetzner VPS Speedtest Cost| -$3.39
 #### The small stuff:
 - We continued the Decked Out community crossover event, welcoming the VintageBeef and Scar communities onto custom server instances of the Decked Out map. We were relieved to get this wrapped up ahead of the Season 4 launch, and a huge shoutout to Dex, Mens, and Twist for their hard work in making these crossover events happen, they've been really well received by all communities involved.
 
-- We delegated all responsibility of the hotly-requested Slabserver Wiki to the slightly regretful requestee, GamingTwist. Rising to his new responsibilities, he has already setup Discord OAuth, spend an entire week battling MediaWiki formatting, and is now working on ways to improve ease of community collaboration, which should enable more people to help contribute to the project.
+- We delegated all responsibility of the hotly-requested Slabserver Wiki to the slightly regretful requestee, GamingTwist. Rising to his new responsibilities, he has already setup Discord OAuth, spent an entire week battling MediaWiki formatting, and is now working on ways to improve ease of community collaboration, which should enable more people to help contribute to the project.
 
 #### The medium stuff:
 - We've overhauled our main Proxy network for Season 4, moving from Bungeecord to Velocity due to the former being deprecated. We've also managed to remove the second Proxy network, documented [here](https://github.com/Slabserver/Slabserver-Documentation/wiki/Architecture) for those not familiar with our previous setup.
