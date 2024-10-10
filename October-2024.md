@@ -36,7 +36,7 @@ Dedicated Hetzner Server Cost² | -$115.92
   - Fixed The Nether and The End dimensions in the Resource World having their difficulty set to Easy instead of Hard.
   - Fixed /alpha not functioning correctly due to a missing command alias
   - Fixed Etho’s Wrench not being obtainable on the Creative Server, and not respecting other players' plot permissions or boundaries.
-  - Fixed Modbot’s !ip command not correctly returning the Survival server version
+  - Fixed Modbot’s !ip command not correctly returning the Survival server version.
 
 - We released the S4 LOD data for use with the Distant Horizons mod, allowing players to preload the raw world data for the entire map without having to generate it themselves.
   - Note that this is only the raw world data - builds will still have to be rendered manually once within render distance.
