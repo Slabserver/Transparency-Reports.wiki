@@ -28,8 +28,8 @@ Dedicated Hetzner Server Cost² | -$115.92
 - We added the Etho’s Wrench plugin to S4, which offers a convenient way to rotate blocks in Survival mode. This version comes with some adjustments from S3: 
   - To obtain a basic "Rotate" wrench, drop a Carrot on a Stick into Soul Fire.
   - For the advanced wrenches:
-    - Flip Wrench: Drop a Carrot on a Stick + Gold Ingot into Soul Fire.
-    - Face Wrench: Drop a Carrot on a Stick + Iron Ingot into Soul Fire.
+    - Flip Wrench: Drop a Carrot on a Stick + Iron Ingot into Soul Fire.
+    - Face Wrench: Drop a Carrot on a Stick + Gold Ingot into Soul Fire.
 - We fixed a number of bugs on Survival that were identified since the launch of Season 4:
   - Fixed players appearing at coordinates 0, 0 in The Nether after logging out
   - Fixed Resource World enderporters not teleporting players when activated.
