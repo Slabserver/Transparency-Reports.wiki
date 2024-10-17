@@ -14,7 +14,7 @@ Server Cost²| -$65.99
 
 ---
 
-###Improved Transparency Reports
+### Improved Transparency Reports
 
 You will notice that this transparency report now runs until the 5th of each month. Starting in May, these will no longer be Donation Transparency Reports, and instead evolve into larger Transparency Reports.
 
