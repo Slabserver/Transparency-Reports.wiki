@@ -3,8 +3,8 @@
 
 Costs/Donations |      $
 ---|---
-Monthly Patreon Donations¹| $31.85
-Monthly Paypal Donations¹| $69.95
+Monthly Paypal Donations¹| $31.85
+Monthly Patreon Donations¹| $69.95
 Total Donations (Month)| $101.80
 Existing Rollover Donations| $586.21
 ---|---
