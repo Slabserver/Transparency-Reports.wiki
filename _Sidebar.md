@@ -1,6 +1,7 @@
 # Transparency Reports
 
 ## 2024
+- [November 2024](https://github.com/Slabserver/Transparency-Reports/wiki/November-2024)
 - [October 2024](https://github.com/Slabserver/Transparency-Reports/wiki/October-2024)
 - [September 2024](https://github.com/Slabserver/Transparency-Reports/wiki/September-2024)
 - [August 2024](https://github.com/Slabserver/Transparency-Reports/wiki/August-2024)
