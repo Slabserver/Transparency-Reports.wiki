@@ -22,7 +22,7 @@ Dedicated Hetzner Server Cost² | -$114.61
 
 **Here's a recap of the staff team actions throughout the past month:**
 
-- We’ve written an approval process and guidelines for using Chunkloaders on the Survival server, by popular request. You can find these guidelines here.
+- We’ve written an approval process and guidelines for using Chunkloaders on the Survival server, by popular request. You can find these guidelines [here](https://discord.com/channels/146701388234227712/146702455487463424/1294198592352817184).
 - We introduced a ‘Member Report’ feature into Chester, aimed at providing our community with a clearer, consistent way of flagging member behaviour to staff, and indicating whether they feel it warrants further action.
   - This feature was first mentioned in the January 2024 Transparency Report, though has taken us some time to fully complete, and Season 4’s preparation and launch naturally took priority for us.
   - We highly recommend reading the full [announcement post](https://discord.com/channels/146701388234227712/146702455487463424/1294733545108930611) and [#feedback thread](https://discord.com/channels/146701388234227712/1294712190238068806) for far more detail on the How and Why of this feature, as it’s been incredibly important to us that we get this one right.
