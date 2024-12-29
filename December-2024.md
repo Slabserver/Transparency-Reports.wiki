@@ -1,0 +1,1 @@
+On the 25th of December, we announced that our **Transparency Reports moved to [slabserver.org](https://slabserver.org)**, along with all our other community documentation and links. You can find all future Transparency Reports there.
