@@ -1,5 +1,7 @@
 # Transparency Reports
 
+- [Transparency Reports Have Moved!](https://github.com/Slabserver/Transparency-Reports/wiki/archived)
+
 ## 2024
 - [December 2024](https://github.com/Slabserver/Transparency-Reports/wiki/December-2024)
 - [November 2024](https://github.com/Slabserver/Transparency-Reports/wiki/November-2024)
