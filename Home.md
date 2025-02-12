@@ -1,4 +1,4 @@
-# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# OUR TRANSPARENCY REPORTS HAVE MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
 # THE INFO ON THIS WIKI WILL BE OUT OF DATE!
 
 ## Welcome to the Slabserver Transparency Reports!
