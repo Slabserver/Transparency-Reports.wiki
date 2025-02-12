@@ -1,6 +1,6 @@
 # Transparency Reports
 
-- [**Transparency Reports Have Moved!**](https://github.com/Slabserver/Transparency-Reports/wiki/archived)
+- [**Transparency Reports Have Moved!**](https://github.com/Slabserver/Transparency-Reports/wiki/Migration)
 
 ## 2024
 - [December 2024](https://github.com/Slabserver/Transparency-Reports/wiki/December-2024)
